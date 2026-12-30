@@ -33,6 +33,7 @@ import 'showcases/currency_swap_showcase.dart';
 import 'showcases/premium_progress_stepper_showcase.dart';
 import 'showcases/inline_delete_interaction_showcase.dart';
 import 'showcases/feedback_interaction_showcase.dart';
+import 'showcases/voice_note_pill_showcase.dart';
 import 'showcases/loading_shapes_showcase.dart';
 import 'showcases/signature_draw_pad_showcase.dart';
 import 'showcases/premium_sortable_grid_showcase.dart';
@@ -365,6 +366,12 @@ class _SpringyGrid extends StatelessWidget {
         icon: Icons.thumbs_up_down_outlined,
         category: 'Feedback',
         page: FeedbackInteractionShowcase(),
+      ),
+      _ComponentItem(
+        title: 'Voice Note Pill',
+        icon: Icons.mic_rounded,
+        category: 'Inputs',
+        page: VoiceNotePillShowcase(),
       ),
       _ComponentItem(
         title: 'Loading Shapes',

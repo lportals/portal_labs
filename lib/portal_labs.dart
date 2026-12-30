@@ -153,6 +153,10 @@ export 'src/currency_swap_interaction/models/currency_swap_style.dart';
 export 'src/inline_delete_interaction/inline_delete_interaction.dart';
 export 'src/inline_delete_interaction/models/inline_delete_style.dart';
 
+// Voice Note Pill
+export 'src/voice_note_pill/voice_note_pill.dart';
+export 'src/voice_note_pill/models/voice_note_pill_style.dart';
+
 // Feedback Interaction
 export 'src/feedback_interaction/feedback_interaction.dart';
 export 'src/feedback_interaction/models/feedback_interaction_style.dart';
