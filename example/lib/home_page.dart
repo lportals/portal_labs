@@ -32,6 +32,7 @@ import 'showcases/premium_pagination_showcase.dart';
 import 'showcases/currency_swap_showcase.dart';
 import 'showcases/premium_progress_stepper_showcase.dart';
 import 'showcases/inline_delete_interaction_showcase.dart';
+import 'showcases/confirmation_showcases.dart';
 import 'showcases/feedback_interaction_showcase.dart';
 import 'showcases/loading_shapes_showcase.dart';
 import 'showcases/signature_draw_pad_showcase.dart';
@@ -359,6 +360,18 @@ class _SpringyGrid extends StatelessWidget {
         icon: Icons.delete_sweep_rounded,
         category: 'Interactions',
         page: InlineDeleteInteractionShowcase(),
+      ),
+      _ComponentItem(
+        title: 'Hold to Delete',
+        icon: Icons.delete_outline_rounded,
+        category: 'Interactions',
+        page: HoldDeleteShowcase(),
+      ),
+      _ComponentItem(
+        title: 'Animated PIN',
+        icon: Icons.pin_outlined,
+        category: 'Inputs',
+        page: AnimatedPinShowcase(),
       ),
       _ComponentItem(
         title: 'Feedback Interaction',
