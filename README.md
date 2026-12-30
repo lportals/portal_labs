@@ -92,6 +92,8 @@ external versioning conflicts.
 | 49 | **[Tournament Standings](docs/components/tournament_standings.md)**           | Split-panel tournament standings and bracket viewer with spring stage selection tabs and visual connector lines.                  | Layout          | **[lib/src/tournament_standings](lib/src/tournament_standings)**                     |
 | 50 | **[Swipeable Action Tile](docs/components/swipeable_action_tile.md)**           | Premium physics-based swipeable list tile that reveals custom actions with momentum and spring snapping.                  | Interaction          | **[lib/src/swipeable_action_tile](lib/src/swipeable_action_tile)**                     |
 | 51 | **[Emotion Selector](docs/components/emotion_selector.md)**           | Premium physics-based emotion selector with layout morphing and haptics, modeled after modern health UIs.                 | Interaction          | **[lib/src/emotion_selector](lib/src/emotion_selector)**                     |
+| 53 | **[Hold to Delete](docs/components/hold_to_confirm_delete_button.md)** | Hold to fill a destructive action, then undo it within a timed window. | Interaction | **[lib/src/hold_to_confirm_delete_button](lib/src/hold_to_confirm_delete_button)** |
+| 54 | **[Animated PIN](docs/components/animated_pin_code.md)** | A lock pill that opens into numeric slots, verifies input and clears rejected codes. | Inputs | **[lib/src/animated_pin_code](lib/src/animated_pin_code)** |
 
 
 > 💡 **Tip:** Click on any component's name in the table above to view its live

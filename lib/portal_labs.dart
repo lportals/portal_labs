@@ -149,6 +149,10 @@ export 'src/premium_progress_stepper/models/premium_progress_stepper_style.dart'
 export 'src/currency_swap_interaction/currency_swap_interaction.dart';
 export 'src/currency_swap_interaction/models/currency_swap_style.dart';
 
+// Confirmation controls
+export 'src/hold_to_confirm_delete_button/hold_to_confirm_delete_button.dart';
+export 'src/animated_pin_code/animated_pin_code.dart';
+
 // Inline Delete Interaction
 export 'src/inline_delete_interaction/inline_delete_interaction.dart';
 export 'src/inline_delete_interaction/models/inline_delete_style.dart';
