@@ -51,6 +51,7 @@ import 'showcases/scrollable_subgroups_showcase.dart';
 import 'showcases/tournament_standings_showcase.dart';
 import 'showcases/swipeable_action_tile_showcase.dart';
 import 'showcases/emotion_selector_showcase.dart';
+import 'showcases/playback_controls_showcase.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -474,6 +475,12 @@ class _SpringyGrid extends StatelessWidget {
         icon: Icons.mood_rounded,
         category: 'Inputs',
         page: EmotionSelectorShowcase(),
+      ),
+      _ComponentItem(
+        title: 'Playback Controls',
+        icon: Icons.graphic_eq_rounded,
+        category: 'Inputs',
+        page: PlaybackControlsShowcase(),
       ),
     ];
 

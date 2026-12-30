@@ -92,6 +92,7 @@ external versioning conflicts.
 | 49 | **[Tournament Standings](docs/components/tournament_standings.md)**           | Split-panel tournament standings and bracket viewer with spring stage selection tabs and visual connector lines.                  | Layout          | **[lib/src/tournament_standings](lib/src/tournament_standings)**                     |
 | 50 | **[Swipeable Action Tile](docs/components/swipeable_action_tile.md)**           | Premium physics-based swipeable list tile that reveals custom actions with momentum and spring snapping.                  | Interaction          | **[lib/src/swipeable_action_tile](lib/src/swipeable_action_tile)**                     |
 | 51 | **[Emotion Selector](docs/components/emotion_selector.md)**           | Premium physics-based emotion selector with layout morphing and haptics, modeled after modern health UIs.                 | Interaction          | **[lib/src/emotion_selector](lib/src/emotion_selector)**                     |
+| 55 | **[Playback Controls](docs/components/playback_controls.md)** | A segmented timeline that zooms as you scrub, with pins, playback speed and skip controls. | Inputs | **[lib/src/playback_controls](lib/src/playback_controls)** |
 
 
 > 💡 **Tip:** Click on any component's name in the table above to view its live
