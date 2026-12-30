@@ -231,6 +231,9 @@ export 'src/swipeable_action_tile/swipeable_action_tile.dart';
 export 'src/swipeable_action_tile/models/swipeable_action_tile_style.dart';
 export 'src/swipeable_action_tile/models/swipe_action.dart';
 
+// Playback Controls
+export 'src/playback_controls/playback_controls.dart';
+
 // Emotion Selector
 export 'src/emotion_selector/emotion_selector.dart';
 export 'src/emotion_selector/models/emotion_selector_style.dart';
